@@ -860,6 +860,37 @@
             "spread_open": null
           }
         ]
+      },
+      {
+        "consensus_spread": -37.8,
+        "fetched_at": "2026-11-29T03:48:45.006353+00:00",
+        "lines": [
+          {
+            "provider": "draftkings",
+            "spread": -37.5,
+            "spread_open": null
+          },
+          {
+            "provider": "fanduel",
+            "spread": -36.5,
+            "spread_open": null
+          },
+          {
+            "provider": "betmgm",
+            "spread": -37.5,
+            "spread_open": null
+          },
+          {
+            "provider": "mybookieag",
+            "spread": -39.5,
+            "spread_open": null
+          },
+          {
+            "provider": "bovada",
+            "spread": -38.0,
+            "spread_open": null
+          }
+        ]
       }
     ]
   },
@@ -1691,6 +1722,32 @@
           {
             "provider": "bovada",
             "spread": -2.5,
+            "spread_open": null
+          }
+        ]
+      },
+      {
+        "consensus_spread": -1.4,
+        "fetched_at": "2026-11-29T03:48:45.006353+00:00",
+        "lines": [
+          {
+            "provider": "draftkings",
+            "spread": -2.5,
+            "spread_open": null
+          },
+          {
+            "provider": "fanduel",
+            "spread": -2.5,
+            "spread_open": null
+          },
+          {
+            "provider": "betmgm",
+            "spread": 1.5,
+            "spread_open": null
+          },
+          {
+            "provider": "bovada",
+            "spread": -2.0,
             "spread_open": null
           }
         ]
@@ -2550,6 +2607,32 @@
           {
             "provider": "bovada",
             "spread": -3.5,
+            "spread_open": null
+          }
+        ]
+      },
+      {
+        "consensus_spread": -5.4,
+        "fetched_at": "2026-11-29T03:48:45.006353+00:00",
+        "lines": [
+          {
+            "provider": "fanduel",
+            "spread": -6.5,
+            "spread_open": null
+          },
+          {
+            "provider": "draftkings",
+            "spread": -4.5,
+            "spread_open": null
+          },
+          {
+            "provider": "betmgm",
+            "spread": -4.5,
+            "spread_open": null
+          },
+          {
+            "provider": "bovada",
+            "spread": -6.0,
             "spread_open": null
           }
         ]
@@ -14160,6 +14243,27 @@
             "spread_open": null
           }
         ]
+      },
+      {
+        "consensus_spread": -16.8,
+        "fetched_at": "2026-11-29T03:48:45.006353+00:00",
+        "lines": [
+          {
+            "provider": "fanduel",
+            "spread": -17.5,
+            "spread_open": null
+          },
+          {
+            "provider": "draftkings",
+            "spread": -16.5,
+            "spread_open": null
+          },
+          {
+            "provider": "betmgm",
+            "spread": -16.5,
+            "spread_open": null
+          }
+        ]
       }
     ]
   },
@@ -20763,6 +20867,32 @@
           {
             "provider": "bovada",
             "spread": -10.0,
+            "spread_open": null
+          }
+        ]
+      },
+      {
+        "consensus_spread": 5.4,
+        "fetched_at": "2026-11-29T03:48:45.006353+00:00",
+        "lines": [
+          {
+            "provider": "draftkings",
+            "spread": 5.5,
+            "spread_open": null
+          },
+          {
+            "provider": "fanduel",
+            "spread": 5.5,
+            "spread_open": null
+          },
+          {
+            "provider": "betmgm",
+            "spread": 5.5,
+            "spread_open": null
+          },
+          {
+            "provider": "bovada",
+            "spread": 5.0,
             "spread_open": null
           }
         ]
