@@ -1,24 +1,24 @@
 # 2026 Season Report — to date
 
-_302/302 games graded across 12 week(s)._
+_336/336 games graded across 13 week(s)._
 
 _Capture cadence changed at **week 04** (D44). Close-age and timeliness figures below are reported per era and never blended across it._
 
 ### Games of interest, by lean side (D27 — read this before the blended numbers)
 
-_281 of 302 games carry a gradable lean (194 home / 87 away, 2.23:1)._
+_311 of 336 games carry a gradable lean (215 home / 96 away, 2.24:1)._
 
-_**These are hypothetical leans, not placed bets.** All 281 graded games were NO_BET — this is what the model would have done had it bet, which is how selectivity gets measured (3c.5). No wager was recommended._
+_**These are hypothetical leans, not placed bets.** All 311 graded games were NO_BET — this is what the model would have done had it bet, which is how selectivity gets measured (3c.5). No wager was recommended._
 
 | lean | leans | graded | W-L-P | ATS win% | Wilson 95% | avg CLV |
 |---|---|---|---|---|---|---|
-| home | 194 | 194 | 111-83-0 | 57.2% | [50%–64%] | +0.05 pts (beat close 46.4%, n=194) |
-| away | 87 | 87 | 56-30-1 | 65.1% | [55%–74%] | +0.06 pts (beat close 49.4%, n=87) |
-| _naive: always lean home_ | 281 | 281 | 141-139-1 | 50.4% | [45%–56%] | +0.01 pts (beat close 46.3%, n=281) |
+| home | 215 | 215 | 124-91-0 | 57.7% | [51%–64%] | +0.07 pts (beat close 47.4%, n=215) |
+| away | 96 | 96 | 59-36-1 | 62.1% | [52%–71%] | +0.09 pts (beat close 51.0%, n=96) |
+| _naive: always lean home_ | 311 | 311 | 160-150-1 | 51.6% | [46%–57%] | +0.02 pts (beat close 46.6%, n=311) |
 
-_Model 59.6% vs naive baseline 50.4% on the same games: **+9.3%** — **above** always taking the home team._
+_Model 59.0% vs naive baseline 51.6% on the same games: **+7.4%** — **above** always taking the home team._
 
-_21 neutral games: no side taken — CLV is defined from the bet side's perspective, so it is null rather than 0.0 (D22 f3). Their own selectivity bucket, never win-rated._
+_25 neutral games: no side taken — CLV is defined from the bet side's perspective, so it is null rather than 0.0 (D22 f3). Their own selectivity bucket, never win-rated._
 
 _Leans are structurally home-skewed: TravelBurden/ConsecutiveRoad only penalise the visitor and Altitude only advantages the host (D27). Read the away cell's Wilson interval before drawing anything from it._
 
@@ -55,8 +55,8 @@ _No graded bets in these tiers yet — tier separation unmeasured. An empty brea
 | bucket | games | ATS win% |
 |---|---|---|
 | placed bets | 0 | — |
-| NO_BET (hypothetical lean) | 281 | 59.6% |
-| NO_BET (neutral, no lean) | 21 | — (no side) |
+| NO_BET (hypothetical lean) | 311 | 59.0% |
+| NO_BET (neutral, no lean) | 25 | — (no side) |
 
 _Entire slate NO_BET — selectivity working as designed (dormancy-as-design, 3c.9), not breakage._
 
@@ -64,15 +64,15 @@ _Entire slate NO_BET — selectivity working as designed (dormancy-as-design, 3c
 
 | factor | fired | ATS (W-L) | ATS win% | avg CLV |
 |---|---|---|---|---|
-| Altitude | 13 | 11-2 | 84.6% | +0.35 |
+| Altitude | 16 | 13-3 | 81.2% | +0.44 |
 | ByeAdvantage | 67 | 43-24 | 64.2% | -0.13 |
-| CloseGamePerformance | 75 | 44-31 | 58.7% | -0.20 |
-| ConsecutiveRoad | 64 | 39-25 | 60.9% | +0.02 |
-| DesperationIndex | 2 | 1-1 | 50.0% | +0.50 |
-| PointDifferentialTrends | 104 | 58-45 | 56.3% | -0.02 |
-| Sandwich | 135 | 79-56 | 58.5% | +0.05 |
-| ShortWeek | 45 | 27-18 | 60.0% | +0.09 |
-| TravelBurden | 162 | 100-62 | 61.7% | +0.09 |
+| CloseGamePerformance | 85 | 48-37 | 56.5% | -0.15 |
+| ConsecutiveRoad | 69 | 42-27 | 60.9% | +0.00 |
+| DesperationIndex | 5 | 4-1 | 80.0% | +0.62 |
+| PointDifferentialTrends | 124 | 69-54 | 56.1% | +0.00 |
+| Sandwich | 154 | 89-65 | 57.8% | +0.07 |
+| ShortWeek | 54 | 32-22 | 59.3% | +0.16 |
+| TravelBurden | 168 | 104-64 | 61.9% | +0.10 |
 
 _read the Wilson intervals — first-season per-factor cells are small_
 
@@ -94,11 +94,11 @@ _12 further graded game(s) are not counted here: a neutral lean takes no side, s
 
 | close age | games with CLV | avg CLV | beat the close |
 |---|---|---|---|
-| ≤3 h | 247 | +0.05 | 47.4% |
+| ≤3 h | 276 | +0.08 | 48.9% |
 | 3–12 h | 1 | -0.70 | 0.0% |
-| >12 h | 0 | — | — |
+| >12 h | 1 | -1.20 | 0.0% |
 
-_9 further graded game(s) are not counted here: a neutral lean takes no side, so it has no CLV to age (D22 f3) — the close itself may well have been fresh._
+_13 further graded game(s) are not counted here: a neutral lean takes no side, so it has no CLV to age (D22 f3) — the close itself may well have been fresh._
 
 _The two eras are reported separately and never summed: weeks 1–3 ran one capture wave per kickoff window, week 4 onward runs D44's guarantee + best-effort pair. A single season row would average a fixed cadence with the one that replaced it (D44 §(4))._
 
@@ -116,9 +116,12 @@ _The two eras are reported separately and never summed: weeks 1–3 ran one capt
 | 10 | 8 | 8 | 0 |
 | 11 | 8 | 8 | 0 |
 | 12 | 8 | 8 | 0 |
+| 13 | 8 | 6 | 2 |
 
 _A guarantee slot is judged by the capture run it produced — the earliest observation at or after its scheduled time — and counts as covered when that run landed before the kickoff window it precedes. Best-effort slots are designed to miss and are not counted (D44 implementation ruling 1)._
 _Week 08: the Tue 12:50 ET slot before the 19:00 ET window was served by Tue 10-20 21:39 ET._
+_Week 13: the Wed 12:50 ET slot before the 19:00 ET window was served by Wed 11-25 19:42 ET._
+_Week 13: the Thu 12:50 ET slot before the 19:00 ET window was served by Thu 11-26 19:50 ET._
 
 _D44 tier 4 (escalation at a guarantee miss in 2 or more weeks of any 3): not triggered._
 
