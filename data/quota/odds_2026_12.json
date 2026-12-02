@@ -1,0 +1,12 @@
+{
+  "entries": [
+    {
+      "at": "2026-12-02T11:51:13.445812+00:00",
+      "caller": "build_snapshot",
+      "remaining": 499,
+      "run_id": "46875207696",
+      "used": 1,
+      "week": 14
+    }
+  ]
+}
