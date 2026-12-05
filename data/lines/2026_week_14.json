@@ -950,6 +950,37 @@
             "spread_open": null
           }
         ]
+      },
+      {
+        "consensus_spread": -19.8,
+        "fetched_at": "2026-12-05T22:51:50.291126+00:00",
+        "lines": [
+          {
+            "provider": "draftkings",
+            "spread": -21.5,
+            "spread_open": null
+          },
+          {
+            "provider": "fanduel",
+            "spread": -17.5,
+            "spread_open": null
+          },
+          {
+            "provider": "mybookieag",
+            "spread": -21.5,
+            "spread_open": null
+          },
+          {
+            "provider": "betmgm",
+            "spread": -17.5,
+            "spread_open": null
+          },
+          {
+            "provider": "bovada",
+            "spread": -21.0,
+            "spread_open": null
+          }
+        ]
       }
     ]
   },
@@ -1531,6 +1562,57 @@
           {
             "provider": "fanduel",
             "spread": -13.5,
+            "spread_open": null
+          },
+          {
+            "provider": "betonlineag",
+            "spread": -14.0,
+            "spread_open": null
+          },
+          {
+            "provider": "lowvig",
+            "spread": -14.0,
+            "spread_open": null
+          },
+          {
+            "provider": "mybookieag",
+            "spread": -14.0,
+            "spread_open": null
+          },
+          {
+            "provider": "betmgm",
+            "spread": -14.0,
+            "spread_open": null
+          },
+          {
+            "provider": "betus",
+            "spread": -14.0,
+            "spread_open": null
+          },
+          {
+            "provider": "betrivers",
+            "spread": -14.5,
+            "spread_open": null
+          },
+          {
+            "provider": "bovada",
+            "spread": -14.5,
+            "spread_open": null
+          }
+        ]
+      },
+      {
+        "consensus_spread": -14.2,
+        "fetched_at": "2026-12-05T22:51:50.291126+00:00",
+        "lines": [
+          {
+            "provider": "draftkings",
+            "spread": -14.0,
+            "spread_open": null
+          },
+          {
+            "provider": "fanduel",
+            "spread": -14.5,
             "spread_open": null
           },
           {
