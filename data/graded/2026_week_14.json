@@ -1,0 +1,74 @@
+{
+  "graded": [
+    {
+      "ats_result": null,
+      "away_score": 33,
+      "away_team": "TEXAS TECH",
+      "close_as_of": "2026-12-04T23:33:29.131374+00:00",
+      "closing_spread": -1.2,
+      "clv": null,
+      "game_id": "texas-tech-vs-utah-week14",
+      "graded_at": "2026-12-06T22:57:38.987975+00:00",
+      "home_score": 34,
+      "home_team": "UTAH",
+      "is_hypothetical": true,
+      "week": 14
+    },
+    {
+      "ats_result": "win",
+      "away_score": 17,
+      "away_team": "TEXAS",
+      "close_as_of": "2026-12-05T20:57:13.617724+00:00",
+      "closing_spread": -7.7,
+      "clv": -1.7,
+      "game_id": "texas-vs-georgia-week14",
+      "graded_at": "2026-12-06T22:57:38.987975+00:00",
+      "home_score": 34,
+      "home_team": "GEORGIA",
+      "is_hypothetical": true,
+      "week": 14
+    },
+    {
+      "ats_result": "loss",
+      "away_score": 21,
+      "away_team": "UCLA",
+      "close_as_of": "2026-12-05T22:51:50.291126+00:00",
+      "closing_spread": -14.2,
+      "clv": 0.3,
+      "game_id": "ucla-vs-indiana-week14",
+      "graded_at": "2026-12-06T22:57:38.987975+00:00",
+      "home_score": 31,
+      "home_team": "INDIANA",
+      "is_hypothetical": true,
+      "week": 14
+    },
+    {
+      "ats_result": "win",
+      "away_score": 34,
+      "away_team": "WAKE FOREST",
+      "close_as_of": "2026-12-05T02:55:54.787307+00:00",
+      "closing_spread": -2.9,
+      "clv": 0.4,
+      "game_id": "wake-forest-vs-miami-week14",
+      "graded_at": "2026-12-06T22:57:38.987975+00:00",
+      "home_score": 31,
+      "home_team": "MIAMI",
+      "is_hypothetical": true,
+      "week": 14
+    }
+  ],
+  "meta": {
+    "coverage": {
+      "graded": 4,
+      "no_closing_line": [],
+      "predicted": 4,
+      "ungraded": []
+    },
+    "engine": "grading_v1",
+    "generated_at": "2026-12-06T22:57:38.987975+00:00",
+    "graded_count": 4,
+    "schema_version": 1,
+    "week": 14,
+    "year": 2026
+  }
+}
