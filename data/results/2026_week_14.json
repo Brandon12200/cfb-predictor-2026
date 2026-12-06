@@ -1,0 +1,66 @@
+{
+  "coverage": {
+    "completed": 4,
+    "pending": [],
+    "postponed": [],
+    "predicted": 4,
+    "unmatched": []
+  },
+  "recorded_date": "2026-12-06",
+  "results": [
+    {
+      "away_score": 33,
+      "away_team": "TEXAS TECH",
+      "completed_in_week": 14,
+      "fetched_at": "2026-12-06T22:57:30.376744+00:00",
+      "game_id": "texas-tech-vs-utah-week14",
+      "home_score": 34,
+      "home_team": "UTAH",
+      "neutral_site": true,
+      "source": "cfbd_v2",
+      "start_date": "2026-12-05T01:00:00.000Z",
+      "week": 14
+    },
+    {
+      "away_score": 17,
+      "away_team": "TEXAS",
+      "completed_in_week": 14,
+      "fetched_at": "2026-12-06T22:57:30.376744+00:00",
+      "game_id": "texas-vs-georgia-week14",
+      "home_score": 34,
+      "home_team": "GEORGIA",
+      "neutral_site": true,
+      "source": "cfbd_v2",
+      "start_date": "2026-12-05T21:00:00.000Z",
+      "week": 14
+    },
+    {
+      "away_score": 21,
+      "away_team": "UCLA",
+      "completed_in_week": 14,
+      "fetched_at": "2026-12-06T22:57:30.376744+00:00",
+      "game_id": "ucla-vs-indiana-week14",
+      "home_score": 31,
+      "home_team": "INDIANA",
+      "neutral_site": true,
+      "source": "cfbd_v2",
+      "start_date": "2026-12-06T01:00:00.000Z",
+      "week": 14
+    },
+    {
+      "away_score": 34,
+      "away_team": "WAKE FOREST",
+      "completed_in_week": 14,
+      "fetched_at": "2026-12-06T22:57:30.376744+00:00",
+      "game_id": "wake-forest-vs-miami-week14",
+      "home_score": 31,
+      "home_team": "MIAMI",
+      "neutral_site": true,
+      "source": "cfbd_v2",
+      "start_date": "2026-12-05T17:00:00.000Z",
+      "week": 14
+    }
+  ],
+  "season": 2026,
+  "week": 14
+}
