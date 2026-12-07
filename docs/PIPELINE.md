@@ -275,8 +275,10 @@ timeouts), so **nothing would have reported either one**:
   Wednesday to Saturday, once that week's own predict day had passed, it opened a `stage:predict`
   issue if the claim was missing, unreadable, or stamped `-dirty`. **Since the stop the tripwire runs
   only when freeze-integrity is dispatched**, which is the honest statement of it: the detector is
-  intact and its code is unchanged, but nothing fires it on a clock, so after 2026-12-13 a missing
-  claim is not alarmed — there are no more claims to miss. Watching freeze-integrity itself for a run
+  intact and its code is unchanged, but nothing fires it on a clock. From the stop onward a missing
+  claim is not alarmed, and there are no more claims to miss. The stop merged 2026-12-07 00:48 UTC
+  as `0a65941`, after the week-14 grade. Week 15 has no tracked games, so it never had a claim
+  (D48, appended ruling of 2026-11-26). Watching freeze-integrity itself for a run
   that never happened was considered for this batch and left in the drawer (D48, "explicitly not in
   this batch"). **The two are not the same alarm.**
   A *missing* claim is recoverable: re-dispatching predict writes it, and that run closes the issue
